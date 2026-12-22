@@ -3,8 +3,8 @@ class Brewq < Formula
 
   desc "Read-only Homebrew query and analytics tool"
   homepage "https://github.com/icherniukh/brewq"
-  url "https://github.com/icherniukh/brewq/releases/download/v0.21.0/brewq-0.21.0.tar.gz"
-  sha256 "2b10de2da94ed11d9feca63de35f9ccceea7d0762b14d571a4555ffe70432c9f"
+  url "https://github.com/icherniukh/brewq/releases/download/v0.21.1/brewq-0.21.1.tar.gz"
+  sha256 "cb9fcc1f533055f3e1262b01036513b798cf9b71071eb9a2656ecbe12626ffeb"
   license "MIT"
   depends_on "python@3.12"
 
